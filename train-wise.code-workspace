@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": ".."
+	},
+	{
+		"path": "../../Posture Detection App"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "train-wise"
+  }
+}

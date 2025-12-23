@@ -8,6 +8,7 @@
   --extra-light: #f4f4f4;
   --white: #ffffff;
   --max-width: 1200px;
+  --burgundy: #800020;
 }
 
 * {
@@ -76,6 +77,8 @@ body {
 
 body {
   font-family: "Poppins", sans-serif;
+  background-color: var(--white);
+  color: var(--text-dark);
 }
 
 nav {
@@ -107,7 +110,7 @@ nav {
   font-size: 1.5rem;
 }
 
-.nav__btns .btn span:nth-child(2) {
+.nav__btns .btn span:nth-child(3) {
   display: none;
 }
 
@@ -117,6 +120,16 @@ nav {
 }
 
 .nav__btns .btn:nth-child(1):hover {
+  color: var(--white);
+  background-color: var(--primary-color);
+}
+
+.nav__btns .btn:nth-child(3) {
+  color: var(--text-dark);
+  background-color: var(--extra-light);
+}
+
+.nav__btns .btn:nth-child(3):hover {
   color: var(--white);
   background-color: var(--primary-color);
 }
@@ -139,7 +152,7 @@ header::after {
   top: 50%;
   left: 0;
   transform: translate(-50%, -50%);
-  border: 6rem solid var(--extra-light);
+  border: 6rem solid rgba(0, 0, 0, 0.1);
   border-radius: 100%;
   z-index: -1;
 }
@@ -237,7 +250,7 @@ header::after {
 
 .story__link a {
   font-weight: 500;
-  color: var(--text-dark);
+  color: var(--white);
 }
 
 .story__link a:hover {
@@ -262,17 +275,17 @@ header::after {
   font-size: 4rem;
   font-weight: 600;
   line-height: 4rem;
-  color: var(--extra-light);
+  color: rgba(255, 255, 255, 0.2);
 }
 
 .feature__grid h4 {
   font-size: 1.25rem;
   font-weight: 600;
-  color: var(--text-dark);
+  color: var(--white);
 }
 
 .feature__grid p {
-  color: var(--text-light);
+  color: #e0e0e0;
   line-height: 1.75rem;
 }
 
@@ -290,7 +303,7 @@ header::after {
 }
 
 .membership__container {
-  background-color: var(--extra-light);
+  background-color: rgba(0, 0, 0, 0.2);
   display: grid;
 }
 
@@ -369,7 +382,7 @@ header::after {
 .footer__bar {
   padding: 1rem;
   color: var(--text-light);
-  background-color: var(--extra-light);
+  background-color: rgba(0, 0, 0, 0.2);
   text-align: center;
 }
 
